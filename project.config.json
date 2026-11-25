@@ -1,0 +1,19 @@
+{
+  "packageName": "@xyb-community/histiocytic-neoplasms-workbench",
+  "title": "小组宝 HistioPal · 组织细胞肿瘤工作台",
+  "repository": "https://github.com/xyb-openharness-dsh-plugins/histiocytic-neoplasms-workbench",
+  "description": "面向组织细胞肿瘤（Histiocytic Neoplasms: LCH/ECD/RDD · 小组宝 HistioPal · NCCN #33）患者与照护者的本机优先工作台：CD1a/Langerin/S100/BRAF V600E/MAP2K1 分子分型与受累器官原话、PET SUVmax/cfDNA BRAF VAF%/CRP/晨尿渗透压/血钠/eGFR/血红蛋白/骨痛多饮自评 4 组 8 项指标与一图秀、维莫非尼/考比替尼/曲美替尼/克拉屈滨/DDAVP 治疗历程与垂体尿崩肾保护专护",
+  "slug": "histiocytic-neoplasms-workbench",
+  "layoutMode": "business-first",
+  "businessWidth": 0.65,
+  "targetUsers": "组织细胞肿瘤（朗格汉斯细胞组织细胞增生症 LCH、Erdheim-Chester 病 ECD、Rosai-Dorfman 病 RDD）患者本人与授权家属照护者",
+  "scenario": "患者整理 PET-CT SUVmax、血浆 cfDNA BRAF VAF%、CRP 与血红蛋白、晨尿渗透压与血钠（中枢性尿崩症监测）、eGFR、骨痛疲乏自评及 MAPK 靶向/化疗/去氨加压素记录",
+  "coreFlow": [
+    "选择本地资料目录并登记 PET-CT、BRAF/MAPK 分子病理、尿渗透压/电解质与肾功报告",
+    "核对指标与医生确认分型（LCH/ECD/RDD 受累器官原话），形成多指标归一化一图秀",
+    "录入并回顾 BRAF/MEK 抑制剂、克拉屈滨/阿糖胞苷化疗与 DDAVP 替代治疗事件",
+    "检索组织细胞肿瘤临床试验（三要素+评分方块，排除健康人群/预防性疫苗）",
+    "准备复诊问题清单并严格隔离私密感受记录"
+  ],
+  "completion": "完整 9 大一级菜单与 26 条叶子路由、CSS 类覆盖率门禁与前端语法门禁通过、视觉截图对齐小粉宝/小槿宝基线、三套浏览器探针通过并装入 DSH Desktop"
+}

@@ -1,0 +1,5 @@
+- insert:
+    - id: histio-main
+      name: "@xyb-community/histiocytic-neoplasms-workbench"
+      config:
+        root: !!js dshHomePath('histiocytic')
