@@ -1,0 +1,39 @@
+{
+  "schemaVersion": 1,
+  "disease": "Histiocytic Neoplasms (LCH / ECD / RDD / Histiocytic Sarcoma)",
+  "snapshotDate": "2026-11-25",
+  "retrievedAt": "2026-11-25T02:05:54.156Z",
+  "source": "clinicaltrials_gov",
+  "activeStatuses": [
+    "RECRUITING",
+    "NOT_YET_RECRUITING",
+    "ACTIVE_NOT_RECRUITING",
+    "ENROLLING_BY_INVITATION"
+  ],
+  "queries": [
+    "Langerhans Cell Histiocytosis",
+    "Erdheim-Chester Disease",
+    "Rosai-Dorfman Disease",
+    "Histiocytic Neoplasm"
+  ],
+  "rawUniqueCount": 186,
+  "excludedCount": 142,
+  "recordCount": 44,
+  "dbCount": 44,
+  "sourceStatusRows": 4,
+  "chinaSiteCount": 13,
+  "files": {
+    "trials.jsonl": {
+      "sha256": "679423e2007f28fd837e377df90ccd72c533e02d79c1db476e508a593dd15951",
+      "bytes": 298189
+    },
+    "trials.sqlite": {
+      "sha256": "d3804a000e084e32102aef7b9e42561b129bb20943ad36e6036112dd9b6d7e4a",
+      "bytes": 311296
+    },
+    "SUMMARY.md": {
+      "sha256": "0ca21755160402e794a7b233b8d3342563760440023cb65eda9a1d9464a1eedc",
+      "bytes": 6596
+    }
+  }
+}
